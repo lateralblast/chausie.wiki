@@ -5,141 +5,144 @@ Standard help:
 
 ```
 ./chausie.sh --help
+
 Usage: chausie.sh [OPTIONS...]
 -----
- --action*)
+ --action*) 
    Action to perform (e.g. createvm,deletevm)
- --arch)
+ --arch) 
    Specify architecture
- --boot*)
+ --boot*) 
    VM boot type (e.g. UEFI)
- --bridge)
+ --bridge) 
    VM network bridge
- --cdrom)
+ --cdrom) 
    VM localds cdrom
- --cidr)
+ --cidr) 
    VM CIDR
- --cloud*)
+ --cloud*) 
    VM cloud-init config
- --*codename)
+ --*codename) 
    VM cloud-init config
- --cpus)
+ --cpus) 
    Number of VM CPUs
- --cputype)
+ --cputype) 
    Type of CPU within VM
- --crypt)
+ --crypt) 
    VM password crypt
- --debug)
+ --debug) 
    Run in debug mode
- --dest*)
+ --dest*) 
    Destination of file to copy into VM disk
- --disk)
+ --disk) 
    VM disk file
- --dns)
+ --dns) 
    VM DNS server
- --domain*)
+ --domain*) 
    VM domainname
- --dryrun)
+ --dryrun) 
    Run in dryrun mode
- --features)
+ --features) 
    VM features
- --filegroup)
+ --filegroup) 
    Set group of a file within VM image
- --fileowner)
+ --fileowner) 
    Set owner of a file within VM image
- --fileperms)
+ --fileperms) 
    Set permissions of a file within VM image
- --force)
+ --force) 
    Force mode
- --fqdn)
+ --fqdn) 
    VM FQDN
- --getimage)
+ --getimage) 
    Get Image
- --gateway|--router)
+ --gateway|--router) 
    VM gateway address
- --graphics)
+ --graphics) 
    VM Graphics type
- --gecos)
+ --gecos) 
    GECOS field for user
- --groupid|--gid)
+ --groupid|--gid) 
    Group ID
- --group|--groupname)
+ --group|--groupname) 
    Primary Group a user is member of in VM image
- --groups)
+ --groups) 
    Additional groups a user is a member of in VM image
- --help|--usage|-h)
+ --help|--usage|-h) 
    Print help
- --home*)
+ --home*) 
    Home directory
- --hostdevice)
+ --hostdevice) 
    VM host device pass-through
- --hostname)
+ --hostname) 
    VM hostname
- --imagedir)
+ --imagedir) 
    Image directory
- --imagefile)
+ --imagefile) 
    Image file
- --imageurl)
+ --imageurl) 
    Image URL
- --ip*)
+ --ip*) 
    VM IP address
- --mask)
+ --kernel*) 
+   VM kernel
+ --mask) 
    Enable masking of password and ssh keys
- --name|--vmname)
+ --name|--vmname) 
    Name of VM
- --nettype)
+ --nettype) 
    Net type (e.g. bridge)
- --netbus|netdriver)
+ --netbus|netdriver) 
    Net bus/driver (e.g. virtio)
- --netc*|--networkc*)
+ --netc*|--networkc*) 
    VM network config file
- --netdev|--nic)
+ --netdev|--nic) 
    VM network device (e.g. enp1s0)
- --option*)
+ --option*) 
    Option(s) (e.g. verbose,dryrun)
- --osvariant)
+ --osvariant) 
    Os variant
- --osvers|--release)
+ --osvers|--release) 
    OS version of image
- --packages)
+ --packages) 
    Packages to install in VM
- --password)
+ --password) 
    Password for user (e.g. root)
- --poolname)
+ --poolname) 
    Pool name
- --pooldir)
+ --pooldir) 
    Pool directory
- --post*)
+ --post*) 
    Post install script
- --power*)
+ --power*) 
    VM power state
- --ram)
+ --ram) 
    Amount of VM RAM
- --shell)
+ --shell) 
    User shell in VM image
- --size)
+ --size) 
    Size of VM disk
- --shellcheck)
+ --shellcheck) 
    Run shellcheck on script
- --source*|--input*)
+ --source*|--input*) 
    Source file to copy into VM disk
- --sshkey)
+ --sshkey) 
    SSH key
- --sshkeyfile)
+ --sshkeyfile) 
    SSH key file
- --strict)
+ --strict) 
    Run in strict mode
- --sudoers)
+ --sudoers) 
    Sudoers entry
- --userid|--uid)
+ --userid|--uid) 
    User ID
- --user|--username)
+ --user|--username) 
    Username
- --verbose)
+ --verbose) 
    Run in verbose mode
- --version|-V)
+ --version|-V) 
    Print version
- --virtdir)
+ --virtdir) 
    VM/libvirt base directory
 ```
 
@@ -147,106 +150,118 @@ Options help:
 
 ```
 ./chausie.sh --help options
+
 Options:
 -------
- debug)
+ debug) 
    Enable debug mode
- dryrun)
+ dryrun) 
    Enable dryrun mode (don't execute commands)
- dhcp)
+ dhcp) 
    Use DHCP
- force)
+ force) 
    Force action
- noautoconsole)
+ nohwe*) 
+   Disable HWE kernel
+ hwe*) 
+   Enable HWE kernel
+ noautoconsole) 
    Disable autoconsole
- autoconsole)
+ autoconsole) 
    Enable autoconsole
- noautostart)
+ noautostart) 
    Disable autostart
- autostart)
+ autostart) 
    Enable autostart
- nolocalds)
+ nolocalds) 
    Don't use cloud-localds
- localds)
+ localds) 
    Use cloud-localds
- nolock*)
+ nolock*) 
    Lock password
- lock*)
+ lock*) 
    Lock password
- nobacking)
+ nobacking) 
    Don't use backing (creates a full copy of image)
- options|help)
+ options|help) 
    Print options help
- nomask)
+ nomask) 
    Disable masking of password and ssh keys
- mask)
+ mask) 
    Enable masking of password and ssh keys
- noreboot)
+ nopassthrough) 
+   Enable passthrough
+ passthrough) 
+   Enable passthrough
+ noreboot) 
    Disable reboot
- reboot)
+ reboot) 
    Enable reboot
- strict)
+ strict) 
    Enable strict mode
- verbose)
+ verbose) 
    Enable verbose mode
- version)
-   Print versionn
+ version) 
+   Print version
 ```
 
 Actions help:
 
 ```
 ./chausie.sh --help actions
+
 Actions:
 -------
- action|help)
+ action|help) 
    Print actions help
- *config)
+ *config) 
    Check config
- connect|console)
+ connect|console) 
    Connect to VM console
- copy|upload)
+ copy|upload) 
    Copy file into VM image
- createpool)
+ createpool) 
    Create pool
- createvm)
+ createvm) 
    Create VM
- *network*)
+ *network*) 
    Configure network
- customize|post*)
+ customize|post*) 
    Do postinstall config
- deletepool)
+ deletepool) 
    Delete pool
- deletevm)
+ deletevm) 
    Delete VM
- getimage)
+ getimage) 
    Get image
- *group*)
+ *group*) 
    Add group to to VM image
- *inject*)
+ *inject*) 
    Inject SSH key into VM image
- install*)
+ install*) 
    Install packages in VM image
- listvm*)
+ listvm*) 
    List VMs
- listpool*)
+ listpool*) 
    List pools
- listnet*)
+ listnet*) 
    List nets
- *password*)
+ *password*) 
    Set password for user in VM image
- run*)
+ run*) 
    Run command in VM image
- shellcheck)
+ ssh) 
+   SSH to VM
+ shellcheck) 
    Check script with shellcheck
- shutdown*|stop*)
+ shutdown*|stop*) 
    Stop VM
- start*|boot*)
+ start*|boot*) 
    Start VM
- sudo*)
+ sudo*) 
    Add sudoers entry to VM image
- *user*)
+ *user*) 
    Add user to VM
- version)
+ version) 
    Print version
 ```
