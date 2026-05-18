@@ -4,7 +4,8 @@ Resources
 Further documentation/resources:
 
 - [Detailed Help](Help)
-- [Detailed Examples](Examples)
+- [General Examples](Examples)
+- [Detailed Examples](Detailed)
 - [Check Config](Config)
 - [Dryrun Examples](Dryrun)
 
