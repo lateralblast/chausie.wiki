@@ -5,6 +5,7 @@ Further documentation/resources:
 
 - [Detailed Help](Help)
 - [Detailed Examples](Examples)
+- [Check Config](Config)
 - [Dryrun Examples](Dryrun)
 
 Standard help:
