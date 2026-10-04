@@ -6,6 +6,7 @@ Further documentation/resources:
 - [Detailed Help](Help)
 - [General Examples](Examples)
 - [Detailed Examples](Detailed)
+- [Imagecraft Examples](Imagecraft)
 - [Check Config](Config)
 - [Dryrun Examples](Dryrun)
 
